@@ -10,7 +10,7 @@ using SharpDX.Direct3D11;
 using SharpDX.DXGI;
 using SharpDX;
 
-namespace ToF_Fishing_Bot
+namespace NTE_Fishing_Bot
 {
     public class ScreenStateLogger
     {

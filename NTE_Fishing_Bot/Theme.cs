@@ -3,7 +3,7 @@ using System.Windows;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 
-namespace ToF_Fishing_Bot
+namespace NTE_Fishing_Bot
 {
     public static class Theme
     {
@@ -26,7 +26,7 @@ namespace ToF_Fishing_Bot
         public static ImageSource NightArrowImage = new BitmapImage(new Uri("pack://application:,,,/img/arrow_night.png"));
         public static ImageSource DayInfoImage = new BitmapImage(new Uri("pack://application:,,,/img/info_day.png"));
         public static ImageSource NightInfoImage = new BitmapImage(new Uri("pack://application:,,,/img/info_night.png"));
-        public static ResourceDictionary Styling = new() { Source = new Uri("/Tof_Fishing_Bot;component/Resources/StylingDictionary.xaml", UriKind.RelativeOrAbsolute) };
+        public static ResourceDictionary Styling = new() { Source = new Uri("/NTE_Fishing_Bot;component/Resources/StylingDictionary.xaml", UriKind.RelativeOrAbsolute) };
         public static Style DarkStyle = Styling["btnRoundDark"] as Style;
         public static Style LightStyle = Styling["btnRoundLight"] as Style;
     }

@@ -1,6 +1,6 @@
 ﻿using System.Windows.Forms;
 
-namespace ToF_Fishing_Bot
+namespace NTE_Fishing_Bot
 {
     public class KeycodeHelper
     {

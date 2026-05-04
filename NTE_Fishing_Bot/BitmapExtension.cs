@@ -4,7 +4,7 @@ using System;
 using System.Drawing.Imaging;
 using System.Drawing;
 
-namespace ToF_Fishing_Bot
+namespace NTE_Fishing_Bot
 {
     public static class BitmapExtension
     {

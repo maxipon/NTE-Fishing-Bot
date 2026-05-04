@@ -1,7 +1,7 @@
-﻿<Application x:Class="ToF_Fishing_Bot.App"
+﻿<Application x:Class="NTE_Fishing_Bot.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:ToF_Fishing_Bot"
+             xmlns:local="clr-namespace:NTE_Fishing_Bot"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
          

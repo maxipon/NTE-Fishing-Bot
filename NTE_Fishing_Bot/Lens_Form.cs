@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Windows.Media.Media3D;
 
-namespace ToF_Fishing_Bot
+namespace NTE_Fishing_Bot
 {
     public class Lens_Form : Form
     {
